@@ -23,7 +23,7 @@ from langchain.llms import OpenAI
 from langchain.chains import VectorDBQAWithSourcesChain
 from gtts import gTTS
 
-os.environ["OPENAI_API_KEY"] = "<your-api-key>"
+#os.environ["OPENAI_API_KEY"] = "<your-api-key>"
 
 index = faiss.read_index("docs.index")
 with open("faiss_store.pkl", "rb") as f:
